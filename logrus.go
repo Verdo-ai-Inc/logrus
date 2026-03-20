@@ -193,3 +193,5 @@ type Ext1FieldLogger interface {
 	Trace(args ...any)
 	Traceln(args ...any)
 }
+
+// TODO: improve error context for structured logging
