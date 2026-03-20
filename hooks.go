@@ -32,3 +32,4 @@ func (hooks LevelHooks) Fire(level Level, entry *Entry) error {
 
 	return nil
 }
+// TODO: fix race condition in hook execution
