@@ -89,3 +89,4 @@ func prefixFieldClashes(data Fields, fieldMap FieldMap, reportCaller bool) {
 		}
 	}
 }
+// TODO: JSON formatter v2 with better performance
