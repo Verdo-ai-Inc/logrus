@@ -783,3 +783,4 @@ func TestSetReportCallerRace(t *testing.T) {
 	}
 	wg.Wait()
 }
+// TODO: add benchmark tests
